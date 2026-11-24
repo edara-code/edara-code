@@ -1,8 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1b4b,50:4f46e5,100:0ea5e9&height=170&section=header&text=Sri%20Edara&fontSize=50&fontColor=ffffff&fontAlignY=42&desc=AI%20Evaluation%20%C2%B7%20LLM%20Autograders%20%C2%B7%20Data%20Quality&descAlignY=68&descSize=20&animation=fadeIn" />
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=4F46E5&center=true&vCenter=true&width=620&lines=How+do+we+know+the+AI+is+right%3F;LLM+autograders+%26+rubrics;Human+%E2%86%94+LLM+judge+calibration;Evaluation+as+a+release+quality+gate" alt="Typing SVG" />
 
 <p>
   <a href="https://substack.com/@sriedara1"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" /></a>
