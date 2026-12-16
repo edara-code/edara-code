@@ -30,6 +30,7 @@ I'm working on evaluating AI systems and the data behind them: designing rubrics
 | 📚 **Grounded, factual responses** | Groundedness, citation accuracy, and hallucination rate for retrieval-based (RAG) answers |
 | 🎙️ **Conversational & speech quality** | Intent, transcription, and speaker annotation, plus speech recognition accuracy |
 | ✅ **Quality gates** | Golden sets, sampling audits, annotator scorecards, and CI quality gates (GitHub Actions) that block regressions before release |
+| 🧪 **AI test generation & QA** | Evaluating LLM-written API tests with planted bugs (mutation testing): test validity, requirement coverage, bugs caught, and flakiness |
 | 🚗 **3D LiDAR annotation** | 3D cuboid labeling of driving point clouds in CVAT, evaluated against official ground truth with 3D IoU, center, size, and heading error |
 
 ---
@@ -68,3 +69,21 @@ Hands-on 3D LiDAR annotation for autonomous driving and robotics, from labeling 
 <a href="https://github.com/edara-code/lidar-3d-annotation-eval"><img src="https://img.shields.io/badge/View_project-4f46e5?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <sub>Built mainly with Python and CVAT.</sub>
+
+---
+
+### 🧪 Featured work: [qa-agents-lab](https://github.com/edara-code/qa-agents-lab)
+
+Checking how well an AI can do a tester's job: Gemini writes API tests from requirements, and the tests are run on builds with bugs planted on purpose.
+
+| Layer | What it involves |
+|---|---|
+| **Requirements** | 9 rules for a smart-speaker weather skill, plus an API reference and recorded test data |
+| **Planted bugs** | 7 builds that each break one requirement, verified with reference checks |
+| **Evaluation** | Test validity, requirement coverage, bugs caught, and flakiness across recorded, flaky, and live runs |
+
+**Results:** 35 of 35 tests valid · 9 of 9 requirements covered · 7 of 7 planted bugs caught, 3 of them by only one test
+
+<a href="https://github.com/edara-code/qa-agents-lab"><img src="https://img.shields.io/badge/View_project-4f46e5?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<sub>Built mainly with Python, FastAPI, and pytest.</sub>
